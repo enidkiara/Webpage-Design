@@ -10,6 +10,27 @@ body {
     color: #333;
 }
 
+#main-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: red;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    transform: translateY(-100%); /* hidden above the page */
+    transition: transform 0.4s ease; /* smooth slide in/out */
+    z-index: 1000; /* stay on top */
+  }
+  
+  /* When we add 'show' class, header slides down */
+  #main-header.show {
+    transform: translateY(0);
+  }
+  
 header {
     display: flex;
     justify-content: space-between;
