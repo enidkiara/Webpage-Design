@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: white;
+    color: #333;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background: rgb(215, 59, 59);
+    color: white;
+  }
+  
+  .logo-container {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo-img {
+    width: 50px;        /* size of logo */
+    height: 50px;
+    margin-right: 15px;  /* space between logo and text */
+  }
+  
+  .logo-text {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: white;
+  }
+  
+
+header .logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.hero {
+    position: relative;
+    background: rgb(215, 59, 59);
+    color: white;
+    text-align: left; /* text aligns left next to logo */
+    padding: 80px 20px;
+    overflow: hidden;
+    justify-content: center; /* centers content horizontally */
+    align-items: center;     /* centers content vertically */
+    flex-direction: column; 
+  }
+  
+  .hero-content {
+    display: flex;
+    align-items: center;
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  .hero-logo {
+    width: 80px;       /* size of logo */
+    height: 80px;
+    margin-right: 20px;
+  }
+  
+  .hero-text h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .hero-text p {
+    font-size: 1.2rem;
+    margin: 0;
+  }
+  
+  .hero .wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 200%;
+    height: 60px;
+    animation: waveMove 3s linear infinite;
+  }
+  
+  @keyframes waveMove {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+.section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+.section h2 {
+    color: rgb(215, 59, 59);;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+footer {
+    text-align: center;
+    background: #f1f1f1;
+    padding: 15px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
