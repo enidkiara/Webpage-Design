@@ -49,6 +49,17 @@ nav a {
     font-weight: 500;
 }
 
+.enroll-btn {
+    background: white;     /* button background */
+    color: red;            /* text color */
+    font-weight: bold;
+  }
+  
+  .enroll-btn:hover {
+    background: #f1f1f1;  /* light hover effect */
+    color: darkred;
+  }
+
 .hero {
     position: relative;
     background: rgb(215, 59, 59);
