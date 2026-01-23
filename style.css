@@ -16,7 +16,7 @@ body {
   /* Section spacing */
   .section {
     padding: 60px 20px;     /* bigger padding for more space */
-    max-width: 100;
+    max-width: 1400px;
     margin: 0 auto;
   }
   
@@ -188,7 +188,7 @@ nav a {
     max-width: 1400px;
     margin: auto;
     padding: 40px 20px;
-    flex-wrap: wrap;        /* stacks on small screens */
+    flex-wrap:wrap;        /* stacks on small screens */
   }
   
   .about-text {
@@ -232,22 +232,51 @@ nav a {
     }
   }
    
-.section {
-    padding: 60px 20px;
-    max-width: 900px;
-    margin: auto;
-}
-
-.section h2 {
-    color: rgb(215, 59, 59);
-    font-size: 1.8rem;
-    margin-bottom: 15px;
-}
-
-footer {
+  .links-section {
+    width: 100%;                /* full screen width */
+    background-color: rgb(215, 59, 59); /* red background */
+    color: white;
+    padding: 60px 40px;         /* internal spacing */
+    box-sizing: border-box;     /* ensures padding doesn’t add extra width */
     text-align: center;
+}
+
+.links-section h2 {
+    font-size: 3rem;
+    margin-bottom: 40px;
+}
+
+.links-container {
+    display: flex;
+    flex-wrap: wrap;            /* stack on smaller screens */
+    justify-content: center;    /* center links */
+    gap: 30px;                  /* space between link cards */
+    width: 100%;
+}
+
+.link-card {
+    background: white;
+    color: rgb(215, 59, 59);
+    padding: 20px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    flex: 0 0 200px;           /* each card takes 200px width */
+    text-align: center;
+    transition: transform 0.3s, background 0.3s, color 0.3s;
+}
+
+.link-card:hover {
     background: #f1f1f1;
-    padding: 15px;
-    font-size: 0.9rem;
-    margin-top: 40px;
+    color: darkred;
+    transform: translateY(-5px);
+}
+
+/* Responsive: smaller cards stack nicely */
+@media (max-width: 800px) {
+    .link-card {
+        flex: 1 1 100%;          /* full width on small screens */
+        max-width: 300px;
+    }
 }
