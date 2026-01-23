@@ -43,11 +43,12 @@
     height: 70px;
     background: #b40000;
     display: flex;
-    justify-content: space-between; /* push left and right apart */
+    justify-content: space-between;
     align-items: center;
     padding: 0 40px;
     z-index: 2000;
 }
+
 
 .nav-left {
     display: flex;
@@ -74,14 +75,8 @@
 }
 
 .nav-right a:hover {
-    color: #50b87f; /* hover color */
+    color: #b4b4b4; /* hover color */
 }
-
-  
-  .top-nav.show {
-    top: 0; /* slide down */
-  }
-  
 
   
   .menu-btn {
@@ -106,7 +101,7 @@
   }
   
   .side-icons a:hover {
-    color: #50b87f;
+    color: #b7b7b7;
     transform: scale(1.2);
   }
   
@@ -444,11 +439,3 @@
     transform: scale(1.05);
     background: #f0f0f0;
   }
-  
-
-  
-  
-  
-
-    
-  
