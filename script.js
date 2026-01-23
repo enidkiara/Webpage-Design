@@ -1,15 +1,12 @@
-  const header = document.getElementById('main-header');
+const topNav = document.querySelector('.top-nav');
+const heroHeight = document.querySelector('.hero-banner').offsetHeight;
 
-  let lastScroll = 0;
-  window.addEventListener('scroll', () => {
-    const currentScroll = window.pageYOffset;
+window.addEventListener('scroll', () => {
+  if (window.scrollY > heroHeight) {
+    topNav.classList.add('show');
+  } else {
+    topNav.classList.remove('show');
+  }
+});
 
-    if (currentScroll > 100) { // scroll down 100px
-      header.classList.add('show'); // show nav
-    } else {
-      header.classList.remove('show'); // hide nav at top
-    }
-
-    lastScroll = currentScroll;
-  });
 
