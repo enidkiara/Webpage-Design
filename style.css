@@ -15,9 +15,9 @@ body {
   
   /* Section spacing */
   .section {
-    padding: 80px 40px;     /* bigger padding for more space */
-    max-width: 1400px;
-    margin: auto;
+    padding: 60px 20px;     /* bigger padding for more space */
+    max-width: 100;
+    margin: 0 auto;
   }
   
   /* Headings */
@@ -187,7 +187,7 @@ nav a {
     gap: 50px;             /* space between text and video */
     max-width: 1400px;
     margin: auto;
-    padding: 80px 20px;
+    padding: 40px 20px;
     flex-wrap: wrap;        /* stacks on small screens */
   }
   
