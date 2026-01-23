@@ -1,86 +1,64 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bellaire High School</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bellaire High School</title>
+  <link rel="stylesheet" href="style.css">
 
+  <!-- Google Font to match the clean UI look -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="social-bar">
-        <a href="https://facebook.com" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
-        <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
-        <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
-        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+
+    <!-- SIDE MENU -->
+    <aside class="side-menu">
+      <button class="menu-btn">≡</button>
+      <div class="side-icons">
+        <i class="fa-solid fa-location-dot"></i>
+        <i class="fa-solid fa-bell"></i>
+        <i class="fa-solid fa-circle-info"></i>
       </div>
-
-    <header id="main-header">
-        <div class="logo-container">
-            <img src="logo.png" alt="Bellaire Logo" class="logo-img">
-            <span class="logo-text">Bellaire High School</span>
-          </div>        
-        <nav>
-            <a href="#about">About</a>
-            <a href="#academics">Academics</a>
-            <a href="#activities">Activities</a>
-            <a href="#contact">Contact</a>
-            <a href="#enroll" class="enroll-btn">ENROLL NOW</a>
-        </nav>
-    </header>
-
-    <section class="hero">
-        <div class="hero-content">
-          <img src="logo.png" alt="Bellaire Logo" class="hero-logo">
-          <div class="hero-text">
-            <h1>Welcome to Bellaire High School</h1>
-            <p>Home of the Cardinals</p>
-          </div>
-        </div>
-        <svg class="wave" viewBox="0 0 2880 60" preserveAspectRatio="none">
-            <!-- Two waves side by side -->
-            <path fill="white" d="
-              M0,30 C360,60 1080,0 1440,30 
-              C1800,60 2520,0 2880,30 
-              L2880,60 L0,60 Z">
-            </path>
-          </svg>
-    </section>
-
-    <section id="about" class="section about-video">
-        <div class="about-container">
-          <!-- About text on the left -->
-          <div class="about-text">
-            <h2>About Us</h2>
-            <p>
-              Bellaire High School is committed to academic excellence, student growth, and community involvement.
-              Our students are encouraged to participate in clubs, sports, and events to build leadership skills and community connections.
-            </p>
-          </div>
+      <div class="side-footer">•••</div>
+    </aside>
+  
+    <!-- HERO SECTION -->
+    <section class="hero-banner">
+  
+      <!-- Large background image -->
+      <img src="back.jpg" class="hero-bg">
+  
+      <!-- Overlapping small images -->
+      <div class="hero-overlaps">
+        <img src="cheer.webp">
+        <img src="big.jpg">
+        <img src="football.jpg">
+      </div>
+  
+      <!-- Title text -->
+      <div class="hero-text-box">
+        <h1 class="hero-title">BELLAIRE HIGH SCHOOL</h1>
+        <p class="hero-sub">FOR SCHOOL. FOR LIFE.</p>
+      </div>
+  
+      <!-- Stamp Logo -->
+      <img src="logo.png" class="stamp-logo">
       
-          <!-- YouTube video on the right -->
-          <div class="video-wrapper">
-            <iframe src="https://www.youtube.com/embed/5DAATQm2Rqs?si=GkpSAMvQnhXfU-_R"
-                    title="Bellaire High School Video"
-                    frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen>
-            </iframe>
-          </div>
-        </div>
-      </section>
-
-      <section class="links-section">
-        <h2>Useful Links</h2>
-        <div class="links-container">
-            <a href="#" class="link-card">School Calendar</a>
-            <a href="#" class="link-card">Student Portal</a>
-            <a href="#" class="link-card">Library</a>
-            <a href="#" class="link-card">Counseling</a>
-            <a href="#" class="link-card">Athletics</a>
-        </div>
     </section>
-<script src="script.js"></script>
-</body>
+  
+    <!-- MAIN INFO SECTION -->
+    <section class="info-section">
+      <div class="info-content">
+        <h2>KNOW & BE KNOWN</h2>
+        <p>
+          Bellaire High School builds excellence through academics, character, and community.
+          Students are challenged to grow, explore, and prepare for their futures.
+        </p>
+        <a href="#" class="read-more">READ MORE</a>
+      </div>
+    </section>
+  
+  </body>
+  
 </html>
