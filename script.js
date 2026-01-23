@@ -1,12 +1,13 @@
 const topNav = document.querySelector('.top-nav');
-const heroHeight = document.querySelector('.hero-banner').offsetHeight;
 
 window.addEventListener('scroll', () => {
-  if (window.scrollY > heroHeight) {
+  if (window.scrollY > 100) { // navbar shows after scrolling 100px
     topNav.classList.add('show');
   } else {
     topNav.classList.remove('show');
   }
 });
+
+
 
 
